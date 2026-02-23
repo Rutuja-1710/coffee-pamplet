@@ -1,1 +1,1 @@
-# coffee-pamplet
+# coffee-shop
