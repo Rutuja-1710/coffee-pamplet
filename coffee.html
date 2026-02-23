@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Coffee Shop</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f2ece6;
+            color: #3e2c1c;
+        }
+
+        .hero {
+            background-image: url("https://i.pinimg.com/736x/8b/66/d7/8b66d794c2c4a69b646702648cd40e3f.jpg");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+
+        .hero h1 {
+            font-size: 40px;
+            margin: 0;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-top: 10px;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 900px;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #6f4e37;
+            margin-bottom: 10px;
+        }
+
+        p {
+            text-align: center;
+            line-height: 1.6;
+        }
+
+        .specialties {
+            display: flex;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: #f8f3ef;
+            padding: 20px;
+            border-radius: 10px;
+            width: 50%;
+            text-align: center;
+        }
+
+        table {
+            width: 100%;
+            margin-top: 15px;
+            border-collapse: collapse;
+        }
+
+        td {
+            padding: 10px;
+            font-size: 16px;
+        }
+
+        td.price {
+            text-align: right;
+        }
+
+        h3 {
+            margin-top: 30px;
+            color: #6f4e37;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="hero">
+        <h1>Welcome to Our Coffee Shop</h1>
+        <p>Enjoy the best coffee in town! ☕</p>
+    </div>
+
+    <div class="container">
+
+        <p>☕ A cup of coffee</p>
+
+        <h2>About Us</h2>
+        <p>
+            We are passionate about serving high-quality coffee and creating a cozy atmosphere
+            for our customers.
+        </p>
+
+        <h2>Our Specialties</h2>
+        <div class="specialties">
+            <div class="card">
+                <h3>Artisan Coffee</h3>
+                <p>
+                    Our expertly roasted beans are sourced from local farms and roasted to perfection.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Homemade Pastries</h3>
+                <p>
+                    Enjoy fresh-baked croissants, muffins, and scones made daily.
+                </p>
+            </div>
+        </div>
+
+        <h2>Our Menu</h2>
+
+        <h3>Coffee</h3>
+        <table>
+            <tr><td>Espresso</td><td class="price">$3.00</td></tr>
+            <tr><td>Cappuccino</td><td class="price">$4.00</td></tr>
+            <tr><td>Latte</td><td class="price">$4.50</td></tr>
+            <tr><td>Mocha</td><td class="price">$5.00</td></tr>
+        </table>
+
+        <h3>Tea</h3>
+        <table>
+            <tr><td>Green Tea</td><td class="price">$2.50</td></tr>
+            <tr><td>Black Tea</td><td class="price">$2.00</td></tr>
+            <tr><td>Herbal Tea</td><td class="price">$3.00</td></tr>
+        </table>
+
+        <h3>Pastries</h3>
+        <table>
+            <tr><td>Croissant</td><td class="price">$2.50</td></tr>
+            <tr><td>Muffin</td><td class="price">$2.00</td></tr>
+            <tr><td>Scone</td><td class="price">$2.75</td></tr>
+        </table>
+
+        <div class="footer">
+            Contact us: All rights reserved © 2026 Coffee Shop
+            Made by Rutuja
+        </div>
+
+    </div>
+
+</body>
+</html>
